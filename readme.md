@@ -1,200 +1,170 @@
-# AEO for Reputation Management — Book Concept, Research, and Plan
+# When Machines Start Lying About You
 
-> A practical, evidence-driven manual showing how to build, defend and reclaim brand narratives in AI answers — for CMOs, PR leads, legal teams, founders and product leads.
+## Status
 
+This book is currently in development. I am actively working on the full manuscript, research architecture, and chapter frameworks.
 
+## Working Title
 
-## 1. One-line concept
+**When Machines Start Lying About You**
+*How AI Rewrites Your Reputation — and How to Take Control Back*
 
-*Brands don’t just rank. They are answered.*
+## Concept Summary
 
-This book explains how organizations can design machine-readable truth (entities, structured data, canonical answers) and operational playbooks (monitoring, evidence pipelines, legal levers) to protect and direct what AI-powered answer engines say about them.
+AI answer engines (ChatGPT, Gemini, Claude, Copilot, Perplexity) increasingly act as the first—and sometimes only—source of truth about individuals and brands. When these systems generate incorrect, warped, or completely fabricated narratives, the consequences shift from minor inconvenience to structural reputational risk.
 
+This book examines the collapse of traditional truth infrastructure, the emergence of synthetic reputations, and the mechanisms required to detect, correct, contain, and pre‑empt machine-generated falsehoods.
 
+## Core Premise
 
-## 2. Why this book now — research brief (executive summary)
+Identity in the AI era is no longer what you claim about yourself, but what machines summarize, infer, or invent about you.
 
-* AI-driven answer systems (chat assistants, RAG-backed LLMs, AI Overviews) increasingly deliver direct answers instead of links. Organizations therefore face a dual problem: visibility **and** narrative control.
+## Target Reader
 
-* Technical primitives that determine being selected as an answer include retrieval pipelines (RAG), structured data and knowledge graph signals, and citation evidence.
+* Founders, CXOs, public figures
+* Reputation managers, PR professionals
+* Policy thinkers, technologists
+* Anyone whose identity is processed by AI systems
 
-* Simultaneously, AI hallucinations and synthesized misinformation present new reputational risks which existing ORM playbooks do not fully address.
+## Structure Overview
 
-* Market gap: existing AEO materials are tactical and SEO-focused; a reputation-first AEO handbook that combines legal, PR, product and technical artefacts is missing.
+The book follows a narrative‑first, systems‑level structure: moving from the moment a machine first lies, to the frameworks needed to prevent the next one.
 
 
 
-## 3. Target readers
+# Full Chapter Outline
 
-* Chief Marketing Officers, Heads of PR / Communication, Reputation & Crisis teams.
-* Legal & compliance counsel working on public statements, takedowns, and defamation issues.
-* Product & Content leads (help centers, docs, developer portals).
-* Agencies, consultants, and executive education participants.
+## **Prologue — The First Lie**
 
+A real-world style narrative of how a single LLM-generated misstatement triggers downstream consequences.
 
 
-## 4. Unique value propositions (what makes this book different)
 
-1. **PR-First AEO:** Focus on the story selection problem — not only how to get seen, but how to *shape the answer*.
-2. **Actionable artifacts:** Press‑answer templates, JSON‑LD snippets, monitoring pipelines, playbooks for takedowns and authoritative counters.
-3. **Interdisciplinary:** Legal, product, technical and PR levers in one concise handbook.
-4. **Academic + Practitioner:** Evidence-backed chapters, classroom-ready case studies, and client-ready workshop modules.
+## **Chapter 1 — The Collapse of Truth Infrastructure**
 
+How traditional guardians of truth (media, search engines, institutions) lost monopoly power.
 
 
-## 5. Book structure (proposed TOC)
 
-### Intro: The age of the answer (3–5k words)
+## **Chapter 2 — Anatomy of a Machine Lie**
 
-* The shift from link-first to answer-first discovery.
-* Brief primer on how modern answer engines work (retrieval, ranking, citation).
-* High-level reputational risks illustrated with vignettes.
+Breakdown of hallucination dynamics:
 
-### Chapter 1 — How answer engines pick answers (4–6k)
+* Missing data
+* Over-generalization
+* Pattern extension
+* Wrong attribution
 
-* Retrieval-Augmented Generation (RAG) explained.
-* Knowledge graph & entity signals.
-* Citation and provenance mechanics.
-* Measurement: what counts as being "selected".
 
-### Chapter 2 — Entity-first strategy: Be the brand machines recognise (4–5k)
 
-* Building machine-readable brand identity: canonical pages, About, corporate disclosures.
-* Knowledge panels, Wikidata, and verified entity sources.
-* Internal org changes needed to own the entity signal.
+## **Chapter 3 — Synthetic Scandals**
 
-### Chapter 3 — Structured truth: Schema, JSON-LD and canonical answers (4–6k)
+How small inaccuracies become full-blown reputational events.
 
-* Practical schema templates for companies, people, products, documents.
-* Designing canonical answers: short answer + context + citations.
-* Appendices with copy-paste JSON-LD templates.
 
-### Chapter 4 — Source & citation engineering (4–6k)
 
-* How to make webpages and documents citable by RAG pipelines.
-* Evidence strength hierarchy (primary sources, third-party verification, peer-reviewed).
-* Publishing cadence and content placement to maximise retrievability.
+## **Chapter 4 — The Invisible Courtroom**
 
-### Chapter 5 — Content architecture for answers (5–7k)
+AI models act as the first layer of judgment before humans ever see your name.
 
-* FAQ-first editorial reframing.
-* Snippet-ready content patterns (definitions, procedures, timelines).
-* Multilingual and localised answer strategies.
 
-### Chapter 6 — Monitoring and signal reinforcement (4–6k)
 
-* Detection pipelines for AI answers referencing your brand.
-* Metrics: answer-share, provenance score, citation velocity.
-* Tooling: combining web monitoring, RAG probes, and human validators.
+## **Chapter 5 — Identity Drift**
 
-### Chapter 7 — Crisis playbook for AI-driven false narratives (5–7k)
+Embeddings mutate your digital identity over time. Your name becomes a probabilistic cluster.
 
-* Rapid response templates for when AI repeats false claims.
-* Legal levers, notice-and-takedown options, and corrective publication strategies.
-* Case flow for escalation: PR → Product → Legal → Platform.
 
-### Chapter 8 — Governance, auditability and ethics (3–5k)
 
-* Designing an internal AEO charter.
-* Audit trails, provenance requirements, and vendor SLAs.
-* Ethical considerations: transparency vs. manipulation.
+## **Chapter 6 — The Domino Effect**
 
-### Chapter 9 — Case studies & playbooks (5–8k)
+Propagation chain:
 
-* 3–5 anonymised or public brand case studies showing wins and recoveries.
-* Detailed playbooks broken into 90‑day sprints.
+1. One assistant generates a false narrative
+2. Others consume and repeat
+3. Search indexes summarize
+4. Platforms reinforce
 
-### Chapter 10 — Roadmap for organisations (2–4k)
 
-* Org chart: where AEO responsibility sits.
-* KPIs, OKRs and executive dashboards.
-* Productisation: workshops, audits, and training modules.
 
-### Appendices
+## **Chapter 7 — Detection Protocols**
 
-* JSON-LD templates (Company, Person, Product, Document).
-* Press‑answer brief template.
-* 20-point AEO Reputation Audit checklist.
-* Glossary of terms.
+Operational detection system:
 
+* Semantic shift monitoring
+* Name-query analysis
+* Hallucination catch‑tests
+* Reputation drift scoring
 
 
-## 6. Research plan & methodology (how the book will be researched)
 
-1. **Literature scan**: Academic papers on RAG, retrieval, and disinformation; industry whitepapers on AI risk and deepfakes; Google Search Central docs on structured data.
-2. **Platform probes**: Controlled queries against Perplexity, ChatGPT (with browsing/RAG where available), Bing Copilot and Google AI Overviews to see how answers cite or source content.
-3. **Interviews**: 8–12 interviews — CMOs, Heads of PR, product owners, and engineers who manage knowledge graphs.
-4. **Case collection**: 5–10 case studies from agency clients or public incidents demonstrating answer selection and remediation.
-5. **Toolkit development**: Create JSON-LD templates, monitoring playbooks and a reproducible 90‑day remediation sprint.
+## **Chapter 8 — Correction Protocols**
 
+The only correction method that works:
 
+1. Counter-content
+2. High-authority anchors
+3. AEO surfaces
+4. Reinforcement cycles
 
-## 7. Research notes (key findings summary)
 
-* RAG architectures use retrieval from indexed passages and are sensitive to provenance and freshness.
-* Structured data and knowledge-graph signals materially increase chance of inclusion in knowledge panels and AI overviews.
-* Reputation teams must manage both content (canonical answers) and evidence (authoritative sources) simultaneously.
 
+## **Chapter 9 — Containment Protocols**
 
+Limit amplification of false narratives:
 
-## 8. Marketing & GTM plan
+* Query interception
+* Narrative hardening
+* Canonical redirect strategies
 
-* **Lead magnet:** 20-point AEO Reputation Audit (collect emails).
-* **Launch channels:** LinkedIn thought-leadership (punchy posts + threads), Flame University executive education workshop, agency client pilots, targeted PR to tech+marketing outlets.
-* **Products:** 2-day workshop, paid audit (90-day remediation), SaaS checklist (spreadsheet + monitoring probes).
-* **Pricing:** Ebook + POD; workshop as premium revenue stream ($2.5k–$10k per cohort depending on corporate).
 
 
+## **Chapter 10 — Pre‑Emption Architecture**
 
-## 9. Deliverables & timeline (first edition)
+Build a future-proof identity:
 
-* Month 0–1: Research & interviews, literature synthesis.
-* Month 2–3: Draft chapters 1–5 + appendices.
-* Month 4: Draft chapters 6–10, case studies.
-* Month 5: Peer review, legal check, draft final.
-* Month 6: Publish ebook + POD; pilot workshop.
+* Verified claims library
+* Canonical biography
+* Machine-readable fact sheets
+* Persistent content lattice
 
 
 
-## 10. Measurement & success metrics
+## **Chapter 11 — The Manual: Defending Your Name**
 
-* Book: pre-orders, downloads, paid workshop sign-ups.
-* Productised service: number of audits sold, conversion to retainer engagements.
-* Thought leadership: LinkedIn engagement and inbound consultancy requests.
+Fully operational checklist-driven chapter. Zero theory.
 
 
 
-## 11. Publisher pitch (1 paragraph)
+## **Epilogue — The Second Lie**
 
-A concise, authoritative manual for CMOs, PR leads and legal counsel who must control what AI-powered answer systems say about their organisations. The book combines technical primers on retrieval and knowledge graphs with PR-grade playbooks, legal templates and reproducible monitoring tools — an immediately actionable toolkit that turns academic research into boardroom-operational practice.
+The next machine-generated distortion emerges—but this time, you are prepared.
 
 
 
-## 12. Assets to prepare while writing
+## Research Sources (In Progress)
 
-* List of interview targets.
-* Public incident timelines for case studies.
-* Copies of corporate schema from pilot clients.
-* Example canonical answers and JSON-LD snippets.
+* Published technical papers on hallucinations
+* Embedding drift documentation from major model labs
+* Reputation management literature
+* Policy frameworks on AI misinformation
+* Case studies derived from observable model behaviour
 
 
 
-## 13. Appendix — Suggested chapter-level research sources (for author reference)
+## Book Development Notes
 
-> Note: live reference links and academic citations are maintained separately to allow frequent updates.
+* Style: Narrative, analytical, operational.
+* Tone: High-clarity, non-sensational, system-level realism.
+* Goal: Build the foundational operating manual for protecting identity in the AI era.
 
-* Papers on Retrieval-Augmented Generation (RAG) and evaluation frameworks.
-* Google Search Central documentation on structured data and organization schema.
-* Industry whitepapers on AI and reputation risk (e.g., corporate ORM firms).
-* Policy reports on emerging standards for deepfake detection and provenance (ITU/UN/industry bodies).
 
 
+## Next Steps
 
-## 14. Next actions (immediately)
+* Expand each chapter into a 3,000–6,000 word draft.
+* Integrate diagrams for pipelines, protocols, and validation flows.
+* Build real-world simulations of propagation chains.
 
-1. Approve this README as the project master plan.
-2. If approved: I will draft Chapters 1–3 with references and 2 reproducible JSON-LD templates.
 
 
-
-*End of README*
+End.
